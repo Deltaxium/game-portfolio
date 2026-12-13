@@ -1932,7 +1932,7 @@ export class SunsealScene extends Phaser.Scene {
     const selectedLinks = selected ? this.comboLinksForTower(selected, s.towers) : [];
     const activeLinks = this.comboLinksForTowers(s.towers);
     const fieldStatuses = this.activeStatuses(s.enemies, s.towers);
-    const tutorial = this.currentTutorialStep();
+    const tutorial = s.won ? undefined : this.currentTutorialStep();
     const inTraining = Boolean(tutorial);
     const goldChanged = this.lastGoldDisplay > 0 && this.lastGoldDisplay !== s.gold;
     const locked = (action: string) => this.tutorialAllowsHudAction(action) ? '' : 'disabled';
