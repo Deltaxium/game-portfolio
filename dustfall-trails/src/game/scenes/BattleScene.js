@@ -1366,6 +1366,7 @@ export default class BattleScene extends BaseScene {
     this.currentTutorialTip = null;
     this.tutorialObjects.forEach((object) => object.destroy());
     this.tutorialObjects = [];
+    this.buildCommandButtons();
   }
 
   releaseTutorialBattle() {
