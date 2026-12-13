@@ -1,0 +1,12 @@
+Composited continuous side-scroller background for The Dream Remembers Level 1, The Moonlit Path.
+
+Source art:
+- moonlit-path-plate-a.png
+- moonlit-path-plate-b.png
+- moonlit-path-plate-c.png
+
+Intent:
+Create one full-width runtime background plate from the existing generated moonlit dream landscape plates. Preserve the moonlit meadow, ruins, orchard, pond, corrupted garden, and high dream-fracture atmosphere, but blend them into a single continuous scenery-only backdrop with no hard room borders. The image must not be used as collision. Foreground platforms, hazards, gates, pickups, enemies, and terrain collision remain separate runtime objects.
+
+Postprocess:
+The three generated plates were cropped to the side-scroller horizon band, resized to a shared height, crossfaded with wide overlaps, then unified with a blue-violet dream glaze, distant ridge silhouettes, and mist layers.

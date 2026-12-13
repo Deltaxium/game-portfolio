@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 144" width="96" height="144">
+  <defs>
+    <linearGradient id="cloakFill" x1="48" y1="54" x2="48" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171329"/><stop offset=".55" stop-color="#090817"/><stop offset="1" stop-color="#03040a"/>
+    </linearGradient>
+    <linearGradient id="cloakTrim" x1="23" y1="92" x2="73" y2="135" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6e9f0"/><stop offset=".5" stop-color="#c4d1ff"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="scarfFill" x1="25" y1="52" x2="96" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6fae"/><stop offset=".5" stop-color="#d94d8f"/><stop offset="1" stop-color="#8d2a65"/>
+    </linearGradient>
+    <linearGradient id="hairFill" x1="48" y1="14" x2="48" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b1934"/><stop offset=".62" stop-color="#070817"/><stop offset="1" stop-color="#02030a"/>
+    </linearGradient>
+    <radialGradient id="faceFill" cx="50%" cy="58%" r="65%">
+      <stop stop-color="#eef3ff"/><stop offset=".68" stop-color="#c4d1ff"/><stop offset="1" stop-color="#8e9bea"/>
+    </radialGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="62%">
+      <stop stop-color="#f7fbff"/><stop offset=".42" stop-color="#c4d1ff"/><stop offset="1" stop-color="#a78bfa"/>
+    </radialGradient>
+    <radialGradient id="pendantGlow" cx="50%" cy="50%" r="65%">
+      <stop stop-color="#f6fdff"/><stop offset=".42" stop-color="#8ad6ff"/><stop offset="1" stop-color="#4f7dff"/>
+    </radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.2"/></filter>
+
+    <g id="cloakBack">
+      <path d="M33 60c-6 9-9.4 21.5-10.2 36.2-.5 10.4 1 19.2 4.2 26.2 5.2 4.8 11.8 7.6 19.3 8.6l1.7 4.4 1.8-4.4c7.8-1 14.3-4.2 19.2-9.3 3.2-7.2 4.1-16.2 2.8-27.2-1.4-14-4.7-25.2-9.8-34.5-4.4 2.7-9 4-14 4s-10.6-1.3-15-4Z"
+        fill="url(#cloakFill)" stroke="#dfe5ff" stroke-width="2.2" stroke-linejoin="round"/>
+    </g>
+    <g id="cloakFront">
+      <path d="M25.5 118c6.5 6 14 10 22.5 13.5 8.5-3.5 16.2-8.2 23-14" fill="none" stroke="url(#cloakTrim)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M31 98c3 7.2 8 13 15 18m19-18c-4 7.2-9 13-16 18" fill="none" stroke="#8a78df" stroke-width="1.45" stroke-linecap="round" opacity=".78"/>
+      <path d="M31 116c4 2 8 3.8 13 5m21-5c-4 3-9 4.8-14 6" fill="none" stroke="#c4d1ff" stroke-width="1.15" stroke-linecap="round" opacity=".82"/>
+      <path d="M31 123c3-2 4.7-4 6.5-7m27.5 6.6c-3-1.8-5-4-6.8-6.8" fill="none" stroke="#a78bfa" stroke-width="1.15" stroke-linecap="round" opacity=".72"/>
+      <path d="M35 111c2 2 4 3.5 6.3 4.7m19.6-4.8c-2.1 2.2-4.2 3.8-6.6 5" fill="none" stroke="#c4d1ff" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+    </g>
+    <g id="torso">
+      <path d="M36 62c3.7 2 7.7 3 12 3s8.3-1 12-3c3.2 8 4.9 18 5.2 30.5-3.5 4.5-9.2 7.2-17.2 7.8-8-.5-13.7-3.3-17.2-7.8.3-12.5 2-22.5 5.2-30.5Z"
+        fill="#05050d" opacity=".88"/>
+    </g>
+    <g id="face">
+      <ellipse cx="48" cy="40" rx="22" ry="16.5" fill="url(#faceFill)" stroke="#e6e9f0" stroke-width="2.2"/>
+      <ellipse cx="40.5" cy="41.5" rx="4.1" ry="5.4" fill="url(#eyeGlow)"/>
+      <ellipse cx="55.5" cy="41.5" rx="4.1" ry="5.4" fill="url(#eyeGlow)"/>
+      <ellipse cx="40.5" cy="41.5" rx="10" ry="10" fill="#a78bfa" opacity=".28" filter="url(#softGlow)"/>
+      <ellipse cx="55.5" cy="41.5" rx="10" ry="10" fill="#a78bfa" opacity=".28" filter="url(#softGlow)"/>
+    </g>
+    <g id="head">
+      <use href="#face"/>
+      <path d="M24 39c-.4-17.5 13.4-28.5 30.5-26 13.2 2 21.5 12.6 17.8 28.6-8.6-7.5-20.8-6.2-35-11.8-2 8.6-7.2 12.5-13.3 9.2Z" fill="url(#hairFill)"/>
+      <path d="M28 36c4.7-11.5 17.2-18.5 33-16.8" fill="none" stroke="#4b477d" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+      <path d="M24.7 38.8c-3 9 1.5 16.2 9 17.2m36.6-17.5c2 9-2.2 16-9.4 17.5" fill="none" stroke="#e6e9f0" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="scarf">
+      <path d="M26 54c8-10 34-12 44-.8 1.7 5-1 10.5-8 13.5-9.5 4-22.5 4-31.5-.2-6-3-7.8-7.3-4.5-12.5Z"
+        fill="url(#scarfFill)" stroke="#ff9ac5" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M28 60c8 6 25 8 39 1" fill="none" stroke="#ffb3d2" stroke-width="1.1" stroke-linecap="round" opacity=".55"/>
+      <path d="M62 55c11 .4 23 4.6 32 12.6-6.8 1-9 3.5-4.5 7.6-10.6 1-23.6-2-35.6-11.4Z"
+        fill="url(#scarfFill)" stroke="#ff86bd" stroke-width="1.35" stroke-linejoin="round"/>
+      <path d="M75 61c5 1.8 9 4.2 14 7.4m-20 2.2c5.2.2 10 1.5 14.5 4.2" fill="none" stroke="#ffb3d2" stroke-width="1" stroke-linecap="round" opacity=".52"/>
+      <path d="M78 65.8l-7 3.8 10.5 2.5m7-4.2-6 3.3 9 2.4m-16.2 1.5-4.2 2.6 7 .8" fill="#090817" opacity=".34"/>
+    </g>
+    <g id="pendant">
+      <path d="M45.5 63c1.2 5.4 2 10.7 2.5 16 1-5.8 1.8-11.2 2.5-16" fill="none" stroke="#e6e9f0" stroke-width="1.05" stroke-linecap="round" opacity=".82"/>
+      <circle cx="48" cy="84.5" r="7.4" fill="#071126" stroke="#e6e9f0" stroke-width="1.7"/>
+      <circle cx="48" cy="84.5" r="3.8" fill="url(#pendantGlow)"/>
+      <path d="M43.5 84.5c2-5.8 7-5.8 9 0" fill="none" stroke="#c4d1ff" stroke-width="1.1" stroke-linecap="round" opacity=".8"/>
+      <circle cx="48" cy="84.5" r="13" fill="#8ad6ff" opacity=".18" filter="url(#softGlow)"/>
+      <path d="M44 91.5l4 8 4-8" fill="none" stroke="#c4d1ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="leftArm"><path d="M30 66c-4.8 8.6-7.6 19-9.5 31.5" fill="none" stroke="#0a0917" stroke-width="5.4" stroke-linecap="round"/><path d="M20.5 97.5c-.7 3.6-.7 7.1.8 10.5" fill="none" stroke="#c4d1ff" stroke-width="2.7" stroke-linecap="round"/><path d="M24 105c-.8 4-1.2 7.4-1.4 10.5l4.6-2.8" fill="none" stroke="#ff6fae" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="rightArm"><path d="M66 66c4.8 8.6 7.6 19 9.5 31.5" fill="none" stroke="#0a0917" stroke-width="5.4" stroke-linecap="round"/><path d="M75.5 97.5c.7 3.6.7 7.1-.8 10.5" fill="none" stroke="#c4d1ff" stroke-width="2.7" stroke-linecap="round"/><path d="M72 105c.8 4 1.2 7.4 1.4 10.5l-4.6-2.8" fill="none" stroke="#ff6fae" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="leftLeg"><path d="M40 127l-6.5 14" fill="none" stroke="#0c0c18" stroke-width="4.6" stroke-linecap="round"/><path d="M32 140.5h11" fill="none" stroke="#c4d1ff" stroke-width="1.9" stroke-linecap="round" opacity=".86"/><path d="M35.5 132l5.5 1" fill="none" stroke="#8a78df" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
+    <g id="rightLeg"><path d="M56 127l6.5 14" fill="none" stroke="#0c0c18" stroke-width="4.6" stroke-linecap="round"/><path d="M55 140.5h11" fill="none" stroke="#c4d1ff" stroke-width="1.9" stroke-linecap="round" opacity=".86"/><path d="M55 133l5.5-1" fill="none" stroke="#8a78df" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
+  </defs>
+  <use href="#rightLeg"/>
+</svg>

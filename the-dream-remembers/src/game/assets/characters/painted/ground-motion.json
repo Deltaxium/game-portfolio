@@ -1,0 +1,580 @@
+{
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "puppetModel": {
+    "style": "hand-painted raster",
+    "source": "official dreamer concept sheet",
+    "facing": "right",
+    "stableAnchors": {
+      "feet": {
+        "x": 64,
+        "y": 112
+      },
+      "torso": {
+        "x": 64,
+        "y": 69
+      },
+      "head": {
+        "x": 66,
+        "y": 35
+      },
+      "pendant": {
+        "x": 64,
+        "y": 66
+      }
+    },
+    "notes": "Keep the black bob haircut, glowing eyes, moonlit cloak trim, pink memory scarf, and blue pendant consistent across every frame."
+  },
+  "idle": [
+    {
+      "name": "idle_00",
+      "state": "idle",
+      "duration": 150,
+      "bodyLean": 0,
+      "y": 0,
+      "scarfLift": 0,
+      "scarfTrail": -4,
+      "scarfFlutter": 0,
+      "cloakLift": 0,
+      "cloakSway": 0,
+      "pendantSwing": 0,
+      "leftArm": {
+        "shoulder": -4,
+        "elbow": 6,
+        "handX": -1,
+        "handY": 0
+      },
+      "rightArm": {
+        "shoulder": 4,
+        "elbow": -5,
+        "handX": 1,
+        "handY": 0
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.82,
+      "blink": false
+    },
+    {
+      "name": "idle_01",
+      "state": "idle",
+      "duration": 150,
+      "bodyLean": 0.4,
+      "y": -1,
+      "scarfLift": 1,
+      "scarfTrail": -5,
+      "scarfFlutter": 1,
+      "cloakLift": 0.5,
+      "cloakSway": 1,
+      "pendantSwing": 1,
+      "leftArm": {
+        "shoulder": -3,
+        "elbow": 6,
+        "handX": -1,
+        "handY": -1
+      },
+      "rightArm": {
+        "shoulder": 5,
+        "elbow": -5,
+        "handX": 1,
+        "handY": -1
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.88,
+      "blink": false
+    },
+    {
+      "name": "idle_02",
+      "state": "idle",
+      "duration": 150,
+      "bodyLean": 0.2,
+      "y": -2,
+      "scarfLift": 2,
+      "scarfTrail": -6,
+      "scarfFlutter": 0,
+      "cloakLift": 1,
+      "cloakSway": 1.5,
+      "pendantSwing": 0.5,
+      "leftArm": {
+        "shoulder": -2,
+        "elbow": 5,
+        "handX": -1,
+        "handY": -1
+      },
+      "rightArm": {
+        "shoulder": 4,
+        "elbow": -4,
+        "handX": 1,
+        "handY": -1
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.9,
+      "blink": false
+    },
+    {
+      "name": "idle_03",
+      "state": "idle",
+      "duration": 95,
+      "bodyLean": 0.2,
+      "y": -1,
+      "scarfLift": 1,
+      "scarfTrail": -5,
+      "scarfFlutter": -1,
+      "cloakLift": 0.5,
+      "cloakSway": 1,
+      "pendantSwing": -0.5,
+      "leftArm": {
+        "shoulder": -3,
+        "elbow": 5,
+        "handX": -1,
+        "handY": -1
+      },
+      "rightArm": {
+        "shoulder": 4,
+        "elbow": -4,
+        "handX": 1,
+        "handY": -1
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.45,
+      "blink": true
+    },
+    {
+      "name": "idle_04",
+      "state": "idle",
+      "duration": 150,
+      "bodyLean": -0.2,
+      "y": -1,
+      "scarfLift": 0,
+      "scarfTrail": -4,
+      "scarfFlutter": -1,
+      "cloakLift": 0,
+      "cloakSway": -0.5,
+      "pendantSwing": -1,
+      "leftArm": {
+        "shoulder": -4,
+        "elbow": 6,
+        "handX": -1,
+        "handY": 0
+      },
+      "rightArm": {
+        "shoulder": 3,
+        "elbow": -5,
+        "handX": 1,
+        "handY": 0
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.84,
+      "blink": false
+    },
+    {
+      "name": "idle_05",
+      "state": "idle",
+      "duration": 150,
+      "bodyLean": -0.3,
+      "y": 0,
+      "scarfLift": -1,
+      "scarfTrail": -3,
+      "scarfFlutter": 0,
+      "cloakLift": -0.5,
+      "cloakSway": -1,
+      "pendantSwing": -0.5,
+      "leftArm": {
+        "shoulder": -5,
+        "elbow": 7,
+        "handX": -1,
+        "handY": 0
+      },
+      "rightArm": {
+        "shoulder": 3,
+        "elbow": -6,
+        "handX": 1,
+        "handY": 0
+      },
+      "leftLeg": {
+        "hip": -1,
+        "knee": 2,
+        "footX": -1,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": 1,
+        "knee": -1,
+        "footX": 1,
+        "footY": 0
+      },
+      "eyeGlow": 0.8,
+      "blink": false
+    }
+  ],
+  "run": [
+    {
+      "name": "run_00",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 8,
+      "y": 0,
+      "scarfLift": 7,
+      "scarfTrail": -22,
+      "scarfFlutter": 4,
+      "cloakLift": 4,
+      "cloakSway": -5,
+      "pendantSwing": -4,
+      "leftArm": {
+        "shoulder": 32,
+        "elbow": -22,
+        "handX": 7,
+        "handY": -3
+      },
+      "rightArm": {
+        "shoulder": -35,
+        "elbow": 28,
+        "handX": -8,
+        "handY": 5
+      },
+      "leftLeg": {
+        "hip": -24,
+        "knee": 38,
+        "footX": -8,
+        "footY": 3
+      },
+      "rightLeg": {
+        "hip": 32,
+        "knee": -18,
+        "footX": 11,
+        "footY": -4
+      },
+      "eyeGlow": 0.95,
+      "blink": false
+    },
+    {
+      "name": "run_01",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 9,
+      "y": -2,
+      "scarfLift": 9,
+      "scarfTrail": -25,
+      "scarfFlutter": 6,
+      "cloakLift": 6,
+      "cloakSway": -6,
+      "pendantSwing": -3,
+      "leftArm": {
+        "shoulder": 18,
+        "elbow": -14,
+        "handX": 5,
+        "handY": -4
+      },
+      "rightArm": {
+        "shoulder": -20,
+        "elbow": 20,
+        "handX": -7,
+        "handY": 4
+      },
+      "leftLeg": {
+        "hip": -10,
+        "knee": 18,
+        "footX": -5,
+        "footY": 1
+      },
+      "rightLeg": {
+        "hip": 18,
+        "knee": 8,
+        "footX": 9,
+        "footY": 0
+      },
+      "eyeGlow": 0.93,
+      "blink": false
+    },
+    {
+      "name": "run_02",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 10,
+      "y": -4,
+      "scarfLift": 11,
+      "scarfTrail": -28,
+      "scarfFlutter": 3,
+      "cloakLift": 8,
+      "cloakSway": -3,
+      "pendantSwing": 0,
+      "leftArm": {
+        "shoulder": -3,
+        "elbow": 8,
+        "handX": 1,
+        "handY": -3
+      },
+      "rightArm": {
+        "shoulder": 2,
+        "elbow": -6,
+        "handX": -1,
+        "handY": 3
+      },
+      "leftLeg": {
+        "hip": 14,
+        "knee": 4,
+        "footX": 3,
+        "footY": -2
+      },
+      "rightLeg": {
+        "hip": -4,
+        "knee": 28,
+        "footX": 2,
+        "footY": 4
+      },
+      "eyeGlow": 0.96,
+      "blink": false
+    },
+    {
+      "name": "run_03",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 9,
+      "y": -1,
+      "scarfLift": 8,
+      "scarfTrail": -24,
+      "scarfFlutter": -2,
+      "cloakLift": 5,
+      "cloakSway": 2,
+      "pendantSwing": 3,
+      "leftArm": {
+        "shoulder": -22,
+        "elbow": 18,
+        "handX": -5,
+        "handY": 1
+      },
+      "rightArm": {
+        "shoulder": 24,
+        "elbow": -18,
+        "handX": 6,
+        "handY": -2
+      },
+      "leftLeg": {
+        "hip": 28,
+        "knee": -12,
+        "footX": 9,
+        "footY": -3
+      },
+      "rightLeg": {
+        "hip": -20,
+        "knee": 34,
+        "footX": -7,
+        "footY": 4
+      },
+      "eyeGlow": 0.94,
+      "blink": false
+    },
+    {
+      "name": "run_04",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 8,
+      "y": 0,
+      "scarfLift": 6,
+      "scarfTrail": -21,
+      "scarfFlutter": -5,
+      "cloakLift": 4,
+      "cloakSway": 5,
+      "pendantSwing": 4,
+      "leftArm": {
+        "shoulder": -34,
+        "elbow": 27,
+        "handX": -8,
+        "handY": 5
+      },
+      "rightArm": {
+        "shoulder": 32,
+        "elbow": -22,
+        "handX": 7,
+        "handY": -3
+      },
+      "leftLeg": {
+        "hip": 32,
+        "knee": -18,
+        "footX": 11,
+        "footY": -4
+      },
+      "rightLeg": {
+        "hip": -24,
+        "knee": 38,
+        "footX": -8,
+        "footY": 3
+      },
+      "eyeGlow": 0.95,
+      "blink": false
+    },
+    {
+      "name": "run_05",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 9,
+      "y": -2,
+      "scarfLift": 9,
+      "scarfTrail": -26,
+      "scarfFlutter": -6,
+      "cloakLift": 6,
+      "cloakSway": 6,
+      "pendantSwing": 3,
+      "leftArm": {
+        "shoulder": -20,
+        "elbow": 20,
+        "handX": -7,
+        "handY": 4
+      },
+      "rightArm": {
+        "shoulder": 18,
+        "elbow": -14,
+        "handX": 5,
+        "handY": -4
+      },
+      "leftLeg": {
+        "hip": 18,
+        "knee": 8,
+        "footX": 9,
+        "footY": 0
+      },
+      "rightLeg": {
+        "hip": -10,
+        "knee": 18,
+        "footX": -5,
+        "footY": 1
+      },
+      "eyeGlow": 0.93,
+      "blink": false
+    },
+    {
+      "name": "run_06",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 10,
+      "y": -4,
+      "scarfLift": 12,
+      "scarfTrail": -29,
+      "scarfFlutter": -3,
+      "cloakLift": 8,
+      "cloakSway": 3,
+      "pendantSwing": 0,
+      "leftArm": {
+        "shoulder": 2,
+        "elbow": -6,
+        "handX": -1,
+        "handY": 3
+      },
+      "rightArm": {
+        "shoulder": -3,
+        "elbow": 8,
+        "handX": 1,
+        "handY": -3
+      },
+      "leftLeg": {
+        "hip": -4,
+        "knee": 28,
+        "footX": 2,
+        "footY": 4
+      },
+      "rightLeg": {
+        "hip": 14,
+        "knee": 4,
+        "footX": 3,
+        "footY": -2
+      },
+      "eyeGlow": 0.96,
+      "blink": false
+    },
+    {
+      "name": "run_07",
+      "state": "run",
+      "duration": 82,
+      "bodyLean": 9,
+      "y": -1,
+      "scarfLift": 8,
+      "scarfTrail": -24,
+      "scarfFlutter": 2,
+      "cloakLift": 5,
+      "cloakSway": -2,
+      "pendantSwing": -3,
+      "leftArm": {
+        "shoulder": 24,
+        "elbow": -18,
+        "handX": 6,
+        "handY": -2
+      },
+      "rightArm": {
+        "shoulder": -22,
+        "elbow": 18,
+        "handX": -5,
+        "handY": 1
+      },
+      "leftLeg": {
+        "hip": -20,
+        "knee": 34,
+        "footX": -7,
+        "footY": 4
+      },
+      "rightLeg": {
+        "hip": 28,
+        "knee": -12,
+        "footX": 9,
+        "footY": -3
+      },
+      "eyeGlow": 0.94,
+      "blink": false
+    }
+  ]
+}

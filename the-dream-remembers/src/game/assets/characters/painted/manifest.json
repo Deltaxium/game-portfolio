@@ -1,0 +1,283 @@
+{
+  "frameSize": 128,
+  "sheet": "src/game/assets/runtime/dreamer-chibi-player-painted-sheet.png",
+  "idle": "src/game/assets/runtime/player.png",
+  "frames": [
+    {
+      "index": 0,
+      "name": "idle-model-approved",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 1,
+      "name": "idle-model-hold-01",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 2,
+      "name": "idle-model-hold-02",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 3,
+      "name": "idle-model-hold-03",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 4,
+      "name": "idle-model-hold-04",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 5,
+      "name": "idle-model-hold-05",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 6,
+      "name": "idle-model-hold-06",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 7,
+      "name": "idle-model-hold-07",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 8,
+      "name": "idle-model-hold-08",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 9,
+      "name": "idle-model-hold-09",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 10,
+      "name": "idle-model-hold-10",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 11,
+      "name": "idle-model-hold-11",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 12,
+      "name": "idle-model-hold-12",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 13,
+      "name": "idle-model-hold-13",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 14,
+      "name": "idle-model-hold-14",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 15,
+      "name": "idle-model-hold-15",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 16,
+      "name": "idle-model-hold-16",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 17,
+      "name": "idle-model-hold-17",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 18,
+      "name": "idle-model-hold-18",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 19,
+      "name": "idle-model-hold-19",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 20,
+      "name": "idle-model-hold-20",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 21,
+      "name": "idle-model-hold-21",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 22,
+      "name": "idle-model-hold-22",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 23,
+      "name": "idle-model-hold-23",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 24,
+      "name": "idle-model-hold-24",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 25,
+      "name": "idle-model-hold-25",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 26,
+      "name": "idle-model-hold-26",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 27,
+      "name": "idle-model-hold-27",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 28,
+      "name": "idle-model-hold-28",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 29,
+      "name": "idle-model-hold-29",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 30,
+      "name": "idle-model-hold-30",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 31,
+      "name": "idle-model-hold-31",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 32,
+      "name": "idle-model-hold-32",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 33,
+      "name": "idle-model-hold-33",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 34,
+      "name": "idle-model-hold-34",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 35,
+      "name": "idle-model-hold-35",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 36,
+      "name": "idle-model-hold-36",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 37,
+      "name": "idle-model-hold-37",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 38,
+      "name": "idle-model-hold-38",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 39,
+      "name": "idle-model-hold-39",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 40,
+      "name": "idle-model-hold-40",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 41,
+      "name": "idle-model-hold-41",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 42,
+      "name": "idle-model-hold-42",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 43,
+      "name": "idle-model-hold-43",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 44,
+      "name": "idle-model-hold-44",
+      "state": "idle",
+      "duration": 160
+    },
+    {
+      "index": 45,
+      "name": "idle-model-hold-45",
+      "state": "idle",
+      "duration": 160
+    }
+  ]
+}

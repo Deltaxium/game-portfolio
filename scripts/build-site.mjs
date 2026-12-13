@@ -27,8 +27,16 @@ const copyTargets = [
     to: path.join(outputDir, 'stormwake-isles'),
   },
   {
-    from: path.join(rootDir, 'unnamed'),
-    to: path.join(outputDir, 'unnamed'),
+    from: path.join(rootDir, 'abyssal-iron', 'dist'),
+    to: path.join(outputDir, 'abyssal-iron'),
+  },
+  {
+    from: path.join(rootDir, 'the-dream-remembers', 'dist'),
+    to: path.join(outputDir, 'the-dream-remembers'),
+  },
+  {
+    from: path.join(rootDir, 'sunseal-bastion', 'dist'),
+    to: path.join(outputDir, 'sunseal-bastion'),
   },
 ];
 
